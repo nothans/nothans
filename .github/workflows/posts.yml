@@ -1,0 +1,32 @@
+# Keeps the "Latest posts" list in README.md in step with nothans.com, once a day, committing only when it changed.
+name: Latest posts
+
+on:
+  schedule:
+    - cron: "23 11 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: latest-posts
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: astral-sh/setup-uv@1c37ad07a6a961277cf70c0d37d6f313000f5884 # v10.3.0
+      - run: uv run tools/latest_posts.py
+      - name: Commit if the list changed
+        run: |
+          if git diff --quiet README.md; then
+            echo "no new posts"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -am "update the latest posts"
+            git push
+          fi
