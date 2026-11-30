@@ -5,6 +5,21 @@ I co-founded ioBridge, where we made ThingSpeak.
 In 2011 I started [CheerLights](https://cheerlights.com), so lights all over the world could share one color.
 These days I'm building with AI agents, writing about community and the agentic web, and still making things light up.
 
+## Featured
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://cheerlights.com"><img src="https://raw.githubusercontent.com/cheerlights/.github/main/profile/images/cheerlights-sign.gif" alt="An LED sign spelling CheerLights under a string of lights, sweeping through the CheerLights colors"></a>
+      <br><b><a href="https://github.com/cheerlights">CheerLights</a></b>: one color, shared by lights everywhere since 2011. Change it on the <a href="https://cheerlights.com/discord">Discord</a>, or build a light that follows it.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/nothans/cable-82"><img src="https://raw.githubusercontent.com/nothans/cable-82/main/images/banner.jpg" alt="CABLE 82 on a 1987 Magnavox TV, fed by a Raspberry Pi through an RF modulator"></a>
+      <br><b><a href="https://github.com/nothans/cable-82">CABLE 82</a></b>: your own 1982-style cable channel, with a bulletin board, a program guide, and Jarvis the host, running on a Raspberry Pi. <a href="https://nothans.com/tag/cable-82">The story so far</a>.
+    </td>
+  </tr>
+</table>
+
 ## Latest posts
 
 <!-- posts:start -->
@@ -17,11 +32,9 @@ These days I'm building with AI agents, writing about community and the agentic 
 
 More at [nothans.com](https://nothans.com).
 
-## Things I made
+## More things I made
 
-- [CheerLights](https://github.com/cheerlights): one color, shared by lights everywhere. Change it on the [Discord](https://cheerlights.com/discord), or build a light that follows it.
 - [ThingSpeak Arduino examples](https://github.com/nothans/thingspeak-arduino-examples) and [ESP examples](https://github.com/nothans/thingspeak-esp-examples): sketches that send sensor data to ThingSpeak.
-- [CABLE 82](https://github.com/nothans/cable-82): your own 1982-style cable channel, running on a Raspberry Pi.
 - [IoT Debugger](https://github.com/nothans/iot-debugger): a web tool for poking at the data in an IoT channel.
 - [Abode 101](https://github.com/nothans/abode101): a practical way to learn the Open Knowledge Format, using a house as the example.
 - [DFS Optimizer](https://github.com/nothans/dfs-optimizer): daily fantasy football lineups, optimized in MATLAB.
