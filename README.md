@@ -40,7 +40,9 @@ These days I'm building with AI agents, writing about community and the agentic 
 - [TypeSafe Releases an Update to Jev: Jev 1.14 in Numbers](https://nothans.com/typesafe-releases-an-update-to-jev-jev-1-14-in-numbers), October 16, 2026
 <!-- posts:end -->
 
-More at [nothans.com](https://nothans.com).
+[![New posts by email: subscribe at NotHans.com](images/cta.png)](https://nothans.com/subscribe)
+
+Read every post at [nothans.com](https://nothans.com), or follow along in a feed reader with [nothans.com/feed](https://nothans.com/feed).
 
 ## More things I made
 
