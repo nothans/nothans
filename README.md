@@ -33,11 +33,11 @@ These days I'm building with AI agents, writing about community and the agentic 
 ## Latest posts
 
 <!-- posts:start -->
+- [Arduino UNO R4 WiFi LED Matrix: Scrolling Text with a Custom Font](https://nothans.com/arduino-uno-r4-wifi-led-matrix-custom-font), November 30, 2026
 - [Claude Code and Artifacts: Markdown for Agents, HTML for Humans](https://nothans.com/markdown-for-agents-html-for-humans), November 27, 2026
 - [Building a StackChan Robot With My Son: Meet George Junior](https://nothans.com/stackchan-robot-george-junior), November 26, 2026
 - [AI Agents Are Already Looking for MCP on My Blog: Clues From My Server Logs](https://nothans.com/ai-agents-mcp-server-logs), November 24, 2026
 - [CABLE 82 Welcomes Jarvis, Your On-Screen Assistant](https://nothans.com/cable-82-welcomes-jarvis-your-on-screen-assistant), October 23, 2026
-- [TypeSafe Releases an Update to Jev: Jev 1.14 in Numbers](https://nothans.com/typesafe-releases-an-update-to-jev-jev-1-14-in-numbers), October 16, 2026
 <!-- posts:end -->
 
 [![New posts by email: subscribe at NotHans.com](images/cta.png)](https://nothans.com/subscribe)
