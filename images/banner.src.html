@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <!-- The profile banner, in the NotHans house style: white Oxygen on charcoal, NotHans Blue for shapes only, NotHans.com
-     bottom right. Six line icons run across the top. Rendered to banner.png by
+     bottom right. Six line icons run across the top, and "Hans" in Morse code runs under the name. Rendered to banner.png by
      tools/banner.py (1280 x 400). -->
 <link href="https://fonts.googleapis.com/css2?family=Oxygen:wght@400;700&display=block" rel="stylesheet">
 <style>
@@ -13,9 +13,9 @@
     background: #252525; color: #FFFFFF; font-family: "Oxygen", Arial, sans-serif;
   }
   .icons { position: absolute; left: 0; top: 0; }
-  h1 { position: absolute; left: 72px; top: 150px; margin: 0; font-size: 112px; line-height: 1; font-weight: 700; letter-spacing: -0.02em; }
-  .bars { position: absolute; left: 72px; top: 290px; display: flex; gap: 12px; }
-  .bars span { display: block; height: 16px; background: #1585B5; }
+  .nameplate { position: absolute; left: 72px; top: 150px; width: fit-content; }
+  h1 { margin: 0; font-size: 112px; line-height: 1; font-weight: 700; letter-spacing: -0.02em; }
+  .morse { display: block; width: 100%; height: 16px; margin-top: 28px; fill: #1585B5; }
   .brand { position: absolute; right: 48px; bottom: 36px; font-size: 32px; font-weight: 700; }
 </style>
 </head>
@@ -66,8 +66,12 @@
     <use href="#light"  x="944"  y="28"/>
     <use href="#ainet"  x="1162" y="28"/>
   </svg>
-  <h1>Hans Scharler</h1>
-  <div class="bars" aria-hidden="true"><span style="width:240px"></span><span style="width:96px"></span><span style="width:48px"></span></div>
+  <div class="nameplate">
+    <h1>Hans Scharler</h1>
+    <!-- "Hans" in Morse code (.... .- -. ...): a dot is 1 unit, a dash 3, 1 unit between marks, 3 between letters,
+         31 in all, stretched to the width of the name. -->
+    <svg class="morse" viewBox="0 0 31 1" preserveAspectRatio="none" aria-hidden="true"><rect x="0" width="1" height="1"/><rect x="2" width="1" height="1"/><rect x="4" width="1" height="1"/><rect x="6" width="1" height="1"/><rect x="10" width="1" height="1"/><rect x="12" width="3" height="1"/><rect x="18" width="3" height="1"/><rect x="22" width="1" height="1"/><rect x="26" width="1" height="1"/><rect x="28" width="1" height="1"/><rect x="30" width="1" height="1"/></svg>
+  </div>
   <div class="brand">NotHans.com</div>
 </div>
 </body>

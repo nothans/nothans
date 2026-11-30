@@ -1,4 +1,4 @@
-![Hans Scharler, under a string of lights in the CheerLights colors](images/banner.png)
+![Hans Scharler over a line of Morse code that spells Hans, with six blue icons above and NotHans.com in the corner](images/banner.png)
 
 I'm Hans. I build stuff that connects people and things, then write up what I learned at [nothans.com](https://nothans.com).
 I co-founded ioBridge, where we made ThingSpeak.
