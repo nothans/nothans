@@ -10,12 +10,22 @@ These days I'm building with AI agents, writing about community and the agentic 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://cheerlights.com"><img src="https://raw.githubusercontent.com/cheerlights/.github/main/profile/images/cheerlights-sign.gif" alt="An LED sign spelling CheerLights under a string of lights, sweeping through the CheerLights colors"></a>
+      <a href="https://github.com/cheerlights"><img src="images/card-cheerlights.gif" width="100%" alt="An LED board spelling CheerLights under a string of lights, sweeping through the CheerLights colors"></a>
       <br><b><a href="https://github.com/cheerlights">CheerLights</a></b>: one color, shared by lights everywhere since 2011. Change it on the <a href="https://cheerlights.com/discord">Discord</a>, or build a light that follows it.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/nothans/cable-82"><img src="https://raw.githubusercontent.com/nothans/cable-82/main/images/banner.jpg" alt="CABLE 82 on a 1987 Magnavox TV, fed by a Raspberry Pi through an RF modulator"></a>
-      <br><b><a href="https://github.com/nothans/cable-82">CABLE 82</a></b>: your own 1982-style cable channel, with a bulletin board, a program guide, and Jarvis the host, running on a Raspberry Pi. <a href="https://nothans.com/tag/cable-82">The story so far</a>.
+      <a href="https://github.com/nothans/cable-82"><img src="images/card-cable-82.gif" width="100%" alt="A TV flipping between CABLE 82 channels: the bulletin board, the CABLEVUE guide, and Jarvis, with static between"></a>
+      <br><b><a href="https://github.com/nothans/cable-82">CABLE 82</a></b>: your own 1982-style cable channel on a Raspberry Pi, with a bulletin board, a guide, and Jarvis the host. <a href="https://nothans.com/tag/cable-82">The story so far</a>.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/nothans/abode101"><img src="images/card-abode101.gif" width="100%" alt="The Abode 101 house drawing itself, then a graph of linked knowledge inside it"></a>
+      <br><b><a href="https://github.com/nothans/abode101">Abode 101</a></b>: an AI-maintained knowledge base for your house, and a practical way to learn the Open Knowledge Format.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/matlab/agent-skills-playground"><img src="images/card-skills-playground.gif" width="100%" alt="A Lorenz attractor tracing itself, then a flock of orange Boids, the playground's two app demos"></a>
+      <br><b><a href="https://github.com/matlab/agent-skills-playground">Agent Skills Playground</a></b>: Agent Skills for MATLAB and Simulink work, with demos an agent built, like the Lorenz and Boids apps.
     </td>
   </tr>
 </table>
@@ -36,5 +46,4 @@ More at [nothans.com](https://nothans.com).
 
 - [ThingSpeak Arduino examples](https://github.com/nothans/thingspeak-arduino-examples) and [ESP examples](https://github.com/nothans/thingspeak-esp-examples): sketches that send sensor data to ThingSpeak.
 - [IoT Debugger](https://github.com/nothans/iot-debugger): a web tool for poking at the data in an IoT channel.
-- [Abode 101](https://github.com/nothans/abode101): a practical way to learn the Open Knowledge Format, using a house as the example.
 - [DFS Optimizer](https://github.com/nothans/dfs-optimizer): daily fantasy football lineups, optimized in MATLAB.
