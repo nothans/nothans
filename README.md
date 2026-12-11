@@ -33,11 +33,11 @@ These days I'm building with AI agents, writing about community and the agentic 
 ## Latest posts
 
 <!-- posts:start -->
+- [The Durable Skills Stack: Four AI Skills for 2027](https://nothans.com/durable-skills-stack), December 10, 2026
 - [ThingSpeak Push Notifications: Send Status Updates to Your Phone with ThingHTTP](https://nothans.com/thingspeak-push-notifications), December 8, 2026
 - [The Bitter Lesson for Agent Harnesses: What I Got Right in June, and What FreeHand Taught Me](https://nothans.com/bitter-lesson-agent-harness-freehand), December 8, 2026
 - [A Lo-Fi Live Stream Where You Control the Lights: CheerLights on YouTube and Twitch](https://nothans.com/cheerlights-lofi-live-stream), December 2, 2026
 - [Giant Christmas Bulb Smart Light: Home Depot’s 3 ft Bulb, a WiZ Downlight, and Home Assistant](https://nothans.com/giant-christmas-bulb-smart-light), December 1, 2026
-- [Arduino UNO R4 WiFi LED Matrix: Scrolling Text with a Custom Font](https://nothans.com/arduino-uno-r4-wifi-led-matrix-custom-font), November 30, 2026
 <!-- posts:end -->
 
 [![New posts by email: subscribe at NotHans.com](images/cta.png)](https://nothans.com/subscribe)
